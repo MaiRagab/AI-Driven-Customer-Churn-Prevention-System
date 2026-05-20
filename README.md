@@ -1,6 +1,6 @@
 ## 📊 AI-Driven Customer Churn Prediction System
 Telecom Company A — Data Science Project (GCI World 2026)
-#3📌 Project Overview
+## 📌 Project Overview
 
 This project focuses on building an AI-powered churn prediction system for a telecom company using real customer behavioral, billing, and device data.
 
